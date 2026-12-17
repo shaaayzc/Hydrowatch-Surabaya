@@ -1,0 +1,23 @@
+{
+  "grid_latitude": -7.2759223,
+  "grid_longitude": 112.785774,
+  "grid_elevation_m": 6.0,
+  "units": {
+    "time": "iso8601",
+    "precipitation": "mm",
+    "temperature_2m": "\u00b0C",
+    "relative_humidity_2m": "%",
+    "wind_speed_10m": "km/h",
+    "cloud_cover": "%",
+    "surface_pressure": "hPa"
+  },
+  "request": {
+    "latitude": -7.24917,
+    "longitude": 112.75083,
+    "start_date": "2022-01-01",
+    "end_date": "2025-12-31",
+    "hourly": "precipitation,temperature_2m,relative_humidity_2m,wind_speed_10m,cloud_cover,surface_pressure",
+    "timezone": "Asia/Jakarta"
+  },
+  "downloaded_utc": "2026-12-17T05:10:14.629200+00:00"
+}
